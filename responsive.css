@@ -1,0 +1,119 @@
+@media(max-width:1100px){
+  :root{--gutter:4.5vw}
+  header,.intro{padding-right:2.75vw}
+  header{gap:1rem}
+  .action{padding:.8rem .91rem;font-size:.9rem;gap:.45rem}
+  .calls{gap:.65rem}
+  h1{font-size:7.7vw}
+  .profession{font-size:2.24vw}
+  .hello{font-size:1rem}
+  nav{gap:1.55vw;font-size:.89rem}
+  .hero{grid-template-columns:51% 49%;min-height:36rem}
+  .signature img{width:5rem}
+  .section{padding-block:3.55rem}
+  .about{gap:4vw}
+  .bio p{font-size:1rem}
+  .track{grid-template-columns:1fr 1fr}
+}
+@media(max-width:940px){
+  .hero{grid-template-columns:52% 48%;min-height:33rem}
+  header{grid-column:1 / -1;min-height:5rem;padding-right:var(--gutter);border-bottom:1px solid var(--line)}
+  nav{font-size:.95rem;gap:1.5rem}
+  .intro{padding-block:3.65rem}
+  .feature{grid-row:2}
+  .action{font-size:.89rem;padding-inline:.78rem;min-height:3rem}
+  .calls{flex-wrap:nowrap;gap:.6rem}
+  .action svg{display:none}
+  .caption{left:1.15rem;bottom:1.4rem;gap:.75rem;max-width:calc(100% - 7rem)}
+  .circle{width:2.8rem}
+  .selectors{right:1rem;bottom:1.3rem}
+  .now-title{font-size:1.38rem}
+  .now-meta{font-size:.845rem}
+  .card-title{font-size:1.36rem}
+  .frame .circle{left:.75rem;bottom:.7rem;width:2.25rem}
+  .frame time{right:.7rem;bottom:.7rem}
+  .about-film{aspect-ratio:1/1.05}
+  .track{grid-template-columns:1fr;gap:1.25rem}
+  .track .note,.track .credits{max-width:none}
+  .listen{padding-top:0}
+  #concerts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  :root{--gutter:6vw;--gap:1.1rem}
+  .hero{display:flex;flex-direction:column;min-height:0}
+  header{min-height:4.45rem}
+  .intro{align-self:stretch;padding:2.7rem var(--gutter) 2.8rem}
+  .signature img{width:4.9rem}
+  nav{gap:clamp(.95rem,4vw,1.6rem);font-size:.93rem}
+  .hello{margin:1.1rem 0 1.5rem;max-width:51ch;line-height:1.55}
+  .place{font-size:.76rem;letter-spacing:.12em}
+  h1{font-size:clamp(4.1rem,14vw,6.45rem);margin:.22em 0 .1em}
+  .profession{font-size:clamp(1.3rem,4.8vw,1.75rem)}
+  .calls{gap:.8rem}
+  .action{font-size:.94rem;gap:.5rem;padding-inline:1rem}
+  .action svg{display:block}
+  .feature{height:auto;aspect-ratio:1.37;width:100%}
+  .portrait{object-position:45% 42%}
+  .caption{left:var(--gutter);bottom:1.55rem;gap:.85rem}
+  .selectors{right:var(--gutter);bottom:1.5rem}
+  .selectors button{width:1.6rem}
+  h2{font-size:clamp(2.8rem,8.5vw,3.45rem)}
+  .section{padding-block:3rem}
+  .section-top{flex-direction:column;align-items:start;gap:.8rem;margin-bottom:1.55rem}
+  .filters{margin:0;gap:1.7rem}
+  .filters button{font-size:1rem}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:1.92rem}
+  .track{margin-top:1.65rem}
+  .track-play{width:3rem}
+  .track h3{font-size:clamp(1.74rem,6.5vw,2.3rem)}
+  .artist{font-size:.96rem}
+  .about{grid-template-columns:1fr;gap:2rem}
+  .about figure{grid-row:auto}
+  .about-film{aspect-ratio:16/10}
+  footer{gap:1rem;font-size:.9rem}
+}
+@media(max-width:560px){
+  :root{--gutter:5.3vw}
+  nav{font-size:.89rem;gap:3.75vw}
+  .intro{padding-block:2.15rem 2.25rem}
+  .signature img{width:4.35rem}
+  .action{font-size:clamp(.875rem,3.55vw,.965rem);padding-inline:.4rem;gap:.35rem;flex:1;min-height:3rem;letter-spacing:-.025em}
+  .action svg{width:1.05em;height:1.05em}
+  .calls{gap:.52rem}
+  .feature{aspect-ratio:1.17}
+  .gallery,#concerts{grid-template-columns:1fr}
+  .card-title{font-size:1.67rem}
+  .frame .circle{left:.95rem;bottom:.95rem;width:2.65rem}
+  .frame time{right:.95rem;bottom:.95rem}
+  .section{padding-block:2.85rem}
+  .selectors button{width:1.45rem}
+  .caption{max-width:calc(100% - 6.95rem)}
+  .now-title{font-size:1.34rem}
+  .screen-heading,#film-note{padding:1rem}
+  dialog{width:96vw}
+  .track{gap:1.15rem}
+  .track p{font-size:.98rem}
+}
+@media(max-width:390px){
+  header{gap:.4rem}
+  .signature img{width:3.65rem}
+  nav{gap:3vw;font-size:.87rem}
+  .action svg{display:none}
+  h1{font-size:16vw}
+  .profession{font-size:5.2vw}
+  .calls{gap:.45rem}
+  .action{padding-inline:.32rem}
+  .caption{gap:.6rem}
+  .selectors{right:3vw}
+  .circle{width:2.5rem}
+  .track h3{font-size:1.55rem}
+}
+@media(max-width:350px){
+  .calls{flex-direction:column;align-items:stretch}
+  .action svg{display:block}
+  nav{font-size:.81rem;gap:.55rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}

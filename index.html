@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Isaac Luther — Musician, Producer, Recording Engineer</title>
+  <meta name="description" content="Watch Isaac Luther play piano, keys and guitar, and listen to his work as a producer and recording engineer in Montreal.">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta property="og:title" content="Isaac Luther — Performances & Productions">
+  <meta property="og:description" content="Piano, guitar and studio recordings from Montreal.">
+  <meta property="og:image" content="media/isaac-luther.jpg">
+  <link rel="icon" href="monogram.svg" type="image/svg+xml">
+  <link rel="preload" href="media/isaac-luther.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="waveforms.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.35a1.15 1.15 0 0 1 1.75-.98l13 7.66a1.12 1.12 0 0 1 0 1.94l-13 7.66A1.15 1.15 0 0 1 6 19.65Z" fill="currentColor"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M5 4h5v16H5zm9 0h5v16h-5z" fill="currentColor"/></symbol>
+    <symbol id="phones" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="5" height="9" rx="2"/><rect x="16" y="12" width="5" height="9" rx="2"/></g></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20 10c0 5.6-8 12-8 12S4 15.6 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></g></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5" stroke="currentColor" stroke-width="1.65"/></symbol>
+  </svg>
+  <a class="skip" href="#performances">Skip to performances</a>
+  <main id="top">
+    <div class="hero">
+      <header>
+        <a class="signature" href="#top" aria-label="Isaac Luther home"><img src="signature.svg" alt="Luther" width="112" height="56"></a>
+        <nav aria-label="Main">
+          <a href="#performances">Performances</a>
+          <a href="#productions">Productions</a>
+          <a href="#about">About</a>
+        </nav>
+      </header>
+      <section class="intro" aria-labelledby="name">
+        <p class="place"><svg aria-hidden="true"><use href="#pin"/></svg>Montréal, Canada</p>
+        <h1 id="name">Isaac Luther</h1>
+        <p class="profession">Musician. Producer. Recording Engineer.</p>
+        <p class="hello">I’m a multi-instrumentalist and master’s student in Sound Recording at McGill University. I help students find their own sound, from playing their first chords to mixing a song.</p>
+        <div class="calls">
+          <a class="action dark" href="#performances"><svg aria-hidden="true"><use href="#play"/></svg>Watch Performances</a>
+          <a class="action" href="#productions"><svg aria-hidden="true"><use href="#phones"/></svg>Listen to Productions</a>
+        </div>
+      </section>
+      <section class="feature" aria-label="Featured performances" aria-roledescription="carousel">
+        <button class="feature-play" type="button" aria-label="Play Rain Drops">
+          <img class="portrait" src="media/isaac-luther.jpg" fetchpriority="high" alt="Isaac Luther playing grand piano">
+          <span class="caption">
+            <span class="circle"><svg aria-hidden="true"><use href="#play"/></svg></span>
+            <span class="current" aria-live="polite"><span class="now-title">Rain Drops</span><span class="now-meta">Piano · 1:17</span></span>
+          </span>
+        </button>
+        <div class="selectors" role="group" aria-label="Choose a featured performance"></div>
+      </section>
+    </div>
+    <section class="section performances" aria-labelledby="performances">
+      <div class="section-top">
+        <h2 id="performances">Performances</h2>
+        <div class="filters" role="group" aria-label="Filter by instrument"></div>
+      </div>
+      <div class="gallery" id="concerts"></div>
+    </section>
+    <section class="section productions" aria-labelledby="productions">
+      <h2 id="productions">Productions</h2>
+      <div id="songs"></div>
+      <h3 class="studio-title">In the studio</h3>
+      <div class="gallery" id="sessions"></div>
+    </section>
+    <section class="section about" aria-labelledby="about">
+      <div class="bio">
+        <h2 id="about">About me</h2>
+        <p>I’ve played piano for over 15 years. Some days I’m working on a few bars of Chopin. Other days I’m writing a song, singing or layering trumpet parts in the studio. I also play guitar and bass.</p>
+        <p>I release music as Luther. My album <em>The Ages</em> has passed 10 million streams, and I’m now working toward my master’s in Sound Recording at McGill University in Montréal.</p>
+        <p>In a lesson, I like to start with a song you love. We might work out the chords by ear, try a different rhythm or build a recording in Ableton Live or Pro Tools. Whether it’s your first lesson or you’re finishing a record, my goal is to help you trust your ears and make your own musical choices.</p>
+      </div>
+      <figure>
+        <button class="about-film" data-film="nocturne" aria-label="Watch the Chopin practice take">
+          <img src="media/nocturne.jpg" alt="Practicing at a grand piano in the concert hall" loading="lazy">
+          <span class="circle"><svg aria-hidden="true"><use href="#play"/></svg></span>
+        </button>
+        <figcaption>Practicing Chopin’s Nocturne, Op. 62, No. 1, before recording it as both pianist and engineer.</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer><a class="signature" href="#top" aria-label="Isaac Luther home"><img src="signature.svg" width="112" height="56" alt="Luther"></a><span>© Isaac Luther</span><a href="#top">Back to top</a></footer>
+  <dialog id="screen" aria-labelledby="film-title">
+    <div class="screen-heading"><div><h2 id="film-title"></h2><p id="film-detail"></p></div><button type="button" aria-label="Close player" id="dismiss"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <video playsinline controls controlslist="nodownload" preload="none"></video>
+    <p id="film-note" hidden></p>
+    <p class="message" role="alert"></p>
+  </dialog>
+</body>
+</html>
